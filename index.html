@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KEX Mod Menu - Rainbow Edition</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="rainbow-background"></div>
+    
+    <div class="menu-container">
+        <div class="menu-header">
+            <h1 class="menu-title">KEX MENU</h1>
+            <p class="menu-subtitle">Rainbow Edition</p>
+            <div class="version">v1.0.0</div>
+        </div>
+
+        <div class="menu-content">
+            <div class="categories-panel">
+                <div class="category-title">Categories</div>
+                <div class="categories-list">
+                    <button class="category-btn active" data-category="main">Main</button>
+                    <button class="category-btn" data-category="advantages">Advantages</button>
+                    <button class="category-btn" data-category="visuals">Visuals</button>
+                    <button class="category-btn" data-category="fun">Fun</button>
+                    <button class="category-btn" data-category="settings">Settings</button>
+                    <button class="category-btn" data-category="admin">Admin</button>
+                </div>
+            </div>
+
+            <div class="mods-panel">
+                <div class="search-container">
+                    <input type="text" class="search-input" placeholder="Search mods...">
+                </div>
+
+                <div class="mods-list">
+                    <!-- Main Category -->
+                    <div class="category-content active" id="main">
+                        <div class="mod-item">
+                            <div class="mod-header">
+                                <span class="mod-name">Enabled Mods</span>
+                                <span class="mod-toggle">→</span>
+                            </div>
+                            <div class="mod-tooltip">View all enabled modifications</div>
+                        </div>
+                        <div class="mod-item">
+                            <div class="mod-header">
+                                <span class="mod-name">Favorite Mods</span>
+                                <span class="mod-toggle">→</span>
+                            </div>
+                            <div class="mod-tooltip">Your favorite mods for quick access</div>
+                        </div>
+                        <div class="mod-item">
+                            <div class="mod-header">
+                                <span class="mod-name">Disconnect</span>
+                                <span class="mod-toggle">X</span>
+                            </div>
+                            <div class="mod-tooltip">Disconnect from the current session</div>
+                        </div>
+                    </div>
+
+                    <!-- Advantages Category -->
+                    <div class="category-content" id="advantages">
+                        <div class="mod-item">
+                            <div class="mod-header">
+                                <span class="mod-name">Speed Boost</span>
+                                <input type="checkbox" class="mod-checkbox">
+                            </div>
+                            <div class="mod-tooltip">Increase movement speed</div>
+                        </div>
+                        <div class="mod-item">
+                            <div class="mod-header">
+                                <span class="mod-name">Enhanced Grip</span>
+                                <input type="checkbox" class="mod-checkbox">
+                            </div>
+                            <div class="mod-tooltip">Better control and grip precision</div>
+                        </div>
+                        <div class="mod-item">
+                            <div class="mod-header">
+                                <span class="mod-name">Night Vision</span>
+                                <input type="checkbox" class="mod-checkbox">
+                            </div>
+                            <div class="mod-tooltip">See clearly in dark areas</div>
+                        </div>
+                        <div class="mod-item">
+                            <div class="mod-header">
+                                <span class="mod-name">Wall Walk</span>
+                                <input type="checkbox" class="mod-checkbox">
+                            </div>
+                            <div class="mod-tooltip">Walk on walls and ceilings</div>
+                        </div>
+                    </div>
+
+                    <!-- Visuals Category -->
+                    <div class="category-content" id="visuals">
+                        <div class="mod-item">
+                            <div class="mod-header">
+                                <span class="mod-name">Custom Colors</span>
+                                <input type="checkbox" class="mod-checkbox">
+                            </div>
+                            <div class="mod-tooltip">Customize player colors</div>
+                        </div>
+                        <div class="mod-item">
+                            <div class="mod-header">
+                                <span class="mod-name">Trail Effects</span>
+                                <input type="checkbox" class="mod-checkbox">
+                            </div>
+                            <div class="mod-tooltip">Add visual trails to movements</div>
+                        </div>
+                        <div class="mod-item">
+                            <div class="mod-header">
+                                <span class="mod-name">Neon Mode</span>
+                                <input type="checkbox" class="mod-checkbox">
+                            </div>
+                            <div class="mod-tooltip">Neon glow effect on everything</div>
+                        </div>
+                        <div class="mod-item">
+                            <div class="mod-header">
+                                <span class="mod-name">Rainbow Skin</span>
+                                <input type="checkbox" class="mod-checkbox checked">
+                            </div>
+                            <div class="mod-tooltip">Animated rainbow skin effect</div>
+                        </div>
+                    </div>
+
+                    <!-- Fun Category -->
+                    <div class="category-content" id="fun">
+                        <div class="mod-item">
+                            <div class="mod-header">
+                                <span class="mod-name">Gravity Control</span>
+                                <input type="checkbox" class="mod-checkbox">
+                            </div>
+                            <div class="mod-tooltip">Control gravity in the environment</div>
+                        </div>
+                        <div class="mod-item">
+                            <div class="mod-header">
+                                <span class="mod-name">Music Mode</span>
+                                <input type="checkbox" class="mod-checkbox">
+                            </div>
+                            <div class="mod-tooltip">Sync actions to music</div>
+                        </div>
+                        <div class="mod-item">
+                            <div class="mod-header">
+                                <span class="mod-name">Particle Effects</span>
+                                <input type="checkbox" class="mod-checkbox">
+                            </div>
+                            <div class="mod-tooltip">Spawn cool particle effects</div>
+                        </div>
+                        <div class="mod-item">
+                            <div class="mod-header">
+                                <span class="mod-name">Teleport Gun</span>
+                                <input type="checkbox" class="mod-checkbox">
+                            </div>
+                            <div class="mod-tooltip">Point and teleport anywhere</div>
+                        </div>
+                    </div>
+
+                    <!-- Settings Category -->
+                    <div class="category-content" id="settings">
+                        <div class="mod-item">
+                            <div class="mod-header">
+                                <span class="mod-name">Menu Scale</span>
+                                <span class="mod-toggle">[ 1.0 ]</span>
+                            </div>
+                            <div class="mod-tooltip">Adjust menu size</div>
+                        </div>
+                        <div class="mod-item">
+                            <div class="mod-header">
+                                <span class="mod-name">Change Menu Theme</span>
+                                <span class="mod-toggle">[ Rainbow ]</span>
+                            </div>
+                            <div class="mod-tooltip">Select menu theme</div>
+                        </div>
+                        <div class="mod-item">
+                            <div class="mod-header">
+                                <span class="mod-name">Menu Button</span>
+                                <span class="mod-toggle">[ Primary ]</span>
+                            </div>
+                            <div class="mod-tooltip">Select button to open menu</div>
+                        </div>
+                        <div class="mod-item">
+                            <div class="mod-header">
+                                <span class="mod-name">Sound Volume</span>
+                                <span class="mod-toggle">[ 50% ]</span>
+                            </div>
+                            <div class="mod-tooltip">Adjust sound effects volume</div>
+                        </div>
+                    </div>
+
+                    <!-- Admin Category -->
+                    <div class="category-content" id="admin">
+                        <div class="mod-item admin-item">
+                            <div class="mod-header">
+                                <span class="mod-name">Admin Panel</span>
+                                <span class="mod-toggle">🔐</span>
+                            </div>
+                            <div class="mod-tooltip">Administrator controls (Restricted)</div>
+                        </div>
+                        <div class="mod-item admin-item">
+                            <div class="mod-header">
+                                <span class="mod-name">Server Management</span>
+                                <span class="mod-toggle">🔐</span>
+                            </div>
+                            <div class="mod-tooltip">Manage server settings</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="menu-footer">
+            <div class="footer-info">
+                <span>Mods: <span class="mod-count">15</span></span>
+                <span>Enabled: <span class="enabled-count">3</span></span>
+            </div>
+            <div class="footer-credits">KEX Menu - Rainbow Edition</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
